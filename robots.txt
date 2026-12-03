@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sostituire DOMINIO con il dominio definitivo
+Sitemap: https://DOMINIO/sitemap.xml
