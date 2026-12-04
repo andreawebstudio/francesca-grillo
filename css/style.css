@@ -233,7 +233,7 @@ h3 { font-size: clamp(24px, .6vw + 21px, 29px); }
 .hero .eyebrow { color: var(--accent); margin-bottom: 22px; }
 .hero h1 { font-size: clamp(40px, 4.4vw + 22px, 76px); line-height: 1.04; letter-spacing: -.012em; max-width: 14ch; }
 .hero h1 { color: var(--accent); }
-.hero h1 em { color: var(--aqua); -webkit-text-stroke: 2px var(--accent); paint-order: stroke fill; }
+.hero h1 em { color: var(--aqua); }
 .hero-sub { margin: 26px auto 0; max-width: 620px; font-size: clamp(16px, .35vw + 15px, 19px); line-height: 1.7; font-weight: 500; }
 .hero-ctas { margin-top: 36px; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
 .hero-micro { margin: 28px 0 0; font-size: 13px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; }
